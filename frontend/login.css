@@ -1,0 +1,114 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('../assets/Gamer.jpeg') center/cover no-repeat;
+  
+
+}
+
+
+/* Form Card */
+.container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-box {
+
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 12px 25px rgba(102, 98, 98, 0.25);
+  text-align: center;
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease;
+  
+}
+
+.form-box:hover {
+  transform: translateY(-5px);
+}
+
+.form-box h1 {
+  margin-bottom: 20px;
+  color: rgba(255, 255, 255, 0.801);
+}
+
+/* Input fields */
+.input-group {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  
+}
+
+.input-group i {
+  color: #dfd6d6;
+  margin-right: 10px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 16px;
+  background: transparent;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #98a6b3, #334242);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.4s;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #959e9e, #cee6fa);
+  transform: scale(1.05);
+}
+
+/* Links */
+p {
+  margin-top: 15px;
+  font-size: 15px;
+  color: white;
+}
+
+p a {
+  color: #badefd;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+p a:hover {
+  text-decoration: underline;
+
+}
+h1 {
+  color: white;
+}
+
+/* Placeholder text color */
+input::placeholder {
+  color: #e2cccc;             
+}
+input[type="text"],
+input[type="password"] {
+  color: #e4dfcc; /* default (after leaving) */
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  color: #e4dfcc; /* while typing */
+}

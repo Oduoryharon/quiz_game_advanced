@@ -1,0 +1,34 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Game - Login</title>
+  <link rel="stylesheet" href="login.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-box">
+      <h1>Login</h1>
+      <form id="loginForm"> <!-- ✅ FIXED: lowercase ID -->
+        <div class="input-group">
+          <i class="fa fa-user"></i>
+          <input type="text" id="usernameInput" placeholder="Username" required> <!-- ✅ FIXED -->
+        </div>
+        <div class="input-group">
+          <i class="fa fa-lock"></i>
+          <input type="password" id="passwordInput" placeholder="Password" required> <!-- ✅ FIXED -->
+        </div>
+        <button type="submit" class="btn">Login</button>
+        <p>Don’t have an account? <a href="sign-up.html">Sign Up</a></p>
+      </form>
+      <p id="messageBox"></p> <!-- ✅ FIXED -->
+    </div>
+  </div>
+
+  <!-- ✅ Link to your login logic -->
+  <script type="module" src="login.js"></script>
+</body>
+</html>

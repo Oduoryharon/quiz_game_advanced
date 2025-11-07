@@ -1,0 +1,92 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url('pexels-4.jpg');
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.contact-container {
+  max-width: 600px;
+  margin: 2rem auto;;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: left;
+  color: rgb(228, 218, 218)
+}
+
+.contact-container h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: rgb(218, 218, 218);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  color: rgb(218, 218, 218);
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  background: #ced0d1;
+  color: rgb(39, 39, 197);
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #767b7e;
+}
+
+.contact-info {
+  margin-top: 2rem;
+  font-size: 0.95rem;
+}
+
+.contact-info i {
+  color: red;
+  margin-right: 8px;
+}
+.footer-bottom{
+    color: rgb(218, 218, 218);
+    background: #1f1f1f;               
+    text-align: center;        
+    padding: 1rem;             
+    font-size: 0.9rem;
+    border-top: 1px solid #333;
+        
+}
+.header{
+    background: #1f1f1f;          /* dark background */
+    color: #fff;                  /* white text */
+    padding: 1rem 2rem;
+    display: flex;                /* flexbox for layout */
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;            /* stays at top when scrolling */
+    top: 0;
+    z-index: 1000;
+    font-weight: bold;
+}
+.menu a {
+    color: rgb(228, 217,217);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    transition: color 0.4s;
+}
+.menu a:hover {
+    color:beige;
+}

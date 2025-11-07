@@ -1,0 +1,48 @@
+body {
+      font-family: 'Arial', sans-serif;
+      background-color: hsla(206, 33%, 96%, 0.397);
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #555;
+      max-width: 800px;
+      margin: 20px auto;
+    }
+
+    a {
+      color: #1a73e8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+
+
+.animated-text {
+      opacity: 0;
+      animation: fadeIn 3s ease forwards;
+      font-size: 25px;
+      color: #333;
+      padding: 20px;
+      background-color: #96b3cc;
+      border-radius: 8px;
+      max-width: 450px;
+      margin: auto;
+      text-align: center;
+    }
+     @keyframes fadeIn {
+      to {
+        opacity: 1;
+      }
+    }

@@ -1,0 +1,231 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+       margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url('pexels-2.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .header {
+       background: #1f1f1f;          /* dark background */
+        color: #fff;                  /* white text */
+        padding: 1rem 2rem;
+        display: flex;                /* flexbox for layout */
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;            /* stays at top when scrolling */
+        top: 0;
+        z-index: 1000;
+        font-weight: bold;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: rgb(228, 217, 217);
+      
+    }
+    .menu-icon{
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #00f2fe;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 0.75rem;
+        margin-top: 1rem;
+      }
+      .menu-icon{
+        font-size: 24px;
+        cursor: pointer;
+        display: block;
+      }
+      .menu {
+        display:none;
+        flex-direction: column;
+        position: absolute;
+        background: #333;
+        top: 60px;
+        right: 20px;
+        padding: 10px;
+        border-radius: 6px;
+      }
+      .menu.active {
+        display: flex;
+      }
+      .menu a {
+       color: rgb(228, 217, 217);
+       text-decoration: none;
+       margin: 0 20px;
+       font-weight: bold;
+       transition: color 0.3s;
+}
+    }
+
+      .menu a:hover {
+        color: brown; /* gold on hover */
+      }
+      .menu-icon:hover + .menu{
+        display: flex;
+      }
+   
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu ul {
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+}
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+.login{
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #6a7075, #8d9596);
+  color: rgb(228, 217, 217);
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.8s;
+  text-decoration: none;
+}
+.logo {
+  Display: flex;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: rgb(228, 217, 217);
+  gap: 10px;
+}
+
+.site-footer {
+  background-color: #383d4b;
+  color: rgb(228, 217, 217);
+  padding: 0.5rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer-brand {
+  max-width: 300px;
+}
+
+.footer-logo {
+  width: 60px;
+  height: auto;
+  margin-bottom: 0.5rem;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: brown;
+}
+
+.footer-social .social-icons a {
+  margin-right: 1rem;
+  font-size: 1.5rem;
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+.footer-social .social-icons a:hover {
+  color: #00f2fe;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  border-top: 1px solid #1b171733;
+  padding-top: 1rem;
+}
+.page-wrapper {
+  Display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.content{
+  flex: 1;
+  padding: 50px;
+  color: rgb(228, 217, 217);
+}
+.start-quiz{
+  background: linear-gradient(90deg, #6a7075, #8d9596);
+  color: rgb(228, 217, 217);
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  text-decoration: none;
+}

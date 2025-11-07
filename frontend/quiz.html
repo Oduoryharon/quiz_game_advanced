@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+
+  <div class="header">
+    <div id="logo" class="logo"><i class="fas fa-trophy"></i> Quiz Game</div>
+    <div id="timerDisplay" class="timer">⚡ 15 Seconds</div>
+  </div>
+
+  <!-- Category Selection -->
+  <div id="categoryContainer" class="category-container">
+    <h2>Choose Your Quiz Category</h2>
+    <div class="category-input-section">
+      <input type="text" id="customCategory" placeholder="Enter any category (e.g., Science, History, Movies, etc.)" class="category-input">
+      <button id="startQuizBtn" class="start-quiz-btn">Generate Quiz</button>
+    </div>
+    <div class="category-suggestions">
+      <p>Popular categories:</p>
+      <div class="suggestion-buttons">
+        <button class="suggestion-btn" data-category="Science">Science</button>
+        <button class="suggestion-btn" data-category="History">History</button>
+        <button class="suggestion-btn" data-category="Sports">Sports</button>
+        <button class="suggestion-btn" data-category="Technology">Technology</button>
+        <button class="suggestion-btn" data-category="Movies">Movies</button>
+        <button class="suggestion-btn" data-category="Geography">Geography</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiz Container -->
+  <div id="quizContainer" class="quiz-container" style="display: none;">
+    <div id="questionNumber" class="question-number">Question 1 of 5</div>
+    <div id="questionText" class="question-text">Loading question...</div>
+    <div id="optionsContainer" class="options">
+      <button class="option-btn">Option A</button>
+      <button class="option-btn">Option B</button>
+      <button class="option-btn">Option C</button>
+      <button class="option-btn">Option D</button>
+    </div>
+    <div class="quiz-buttons">
+      <button id="nextBtn" class="next-btn" disabled>Next Question</button>
+      <button id="submitQuizBtn" class="submit-btn" style="display: none;">Submit Quiz</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <main>
+        <h3>Quiz Game</h3>
+        <p>Challange your knowledge. Climb the leaderboard
+        . Play smart, have fun!
+        </p>
+      </main>
+      </div>
+      
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a id="homeLink" href="home.html">Home</a> </li>
+          <li><a id="scoresLink" href="scores.html">Leaderboard</a> </li>
+          <li><a id="loginLink" href="Login.html">Login</a> </li>
+          <li><a id="contactLink" href="contact.html">Contact</a> </li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        
+        <h3>Follow Us</h3>
+        <div id="socialIcons" class="social-icons">
+          <a id="facebookIcon" href="#"><i class="fab fa-facebook-f"></i></a>
+          <a id="instagramIcon" href="#"><i class="fab fa-instagram"></i></a>
+          <a id="linkedinIcon" href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2025 Quiz Game. All rights reserved.
+      </div>
+    </div>
+  
+  </footer>
+  <script src="quiz.js"></script>
+</body>
+</html>

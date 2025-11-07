@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sports Quiz Game</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+   <link rel="stylesheet" href="home.css" />
+   <link rel="stylesheet" href="profile.css" />
+
+</head>
+<body>
+  <div class="page-wrapper">
+        <div class="header">
+          <div class="left-section">
+            
+            <div class="logo" id="logo">
+              <i class="fas fa-trophy"></i> Quiz Game</div>
+          </div>
+          
+          
+          <div class="right-section">
+            
+            <div id="authSection">
+              <a href="Login.html" class="login" id="loginLink">Login</a>
+              
+              <!-- Profile Card -->
+              <!-- Profile Dropdown -->
+              <div id="profileBox" class="profile-dropdown" style="display: none;">
+                <div id="profileToggle" class="profile-toggle">
+                  <div id="profileAvatar" class="profile-avatar-letter"></div>
+                  <span id="welcomeUser" class="profile-name" style="display: none;"></span>
+                  
+                </div>
+
+                <div id="profileMenu" class="profile-menu" style="display: none;">
+                  <button id="logoutBtn" class="logout-btn">Logout</button>
+                </div>
+              </div>
+
+
+            </div>
+
+
+            <div class="menu-icon" id="menuIcon" >☰</div>
+          
+            <nav class="menu" id="menu">
+              <a href="home.html">Home</a>
+              <a href="scores.html">Leaderboard</a>
+              <a href="contact.html">Contact</a>
+            </nav>
+        
+          </div>
+        </div>
+        <div class="content">
+          <h1>Flex your knowledge with the Ultimate Quiz Game!</h1>
+          <p>Dive into the depth of game covering all your favourite games
+            . Test your IQ here and become the champion of champions.</p>
+          <a href="quiz.html" class="start-quiz" id="startQuizBtn">Start Quiz</a>
+
+        </div>
+
+      <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-brand" id="footerbrand">
+          <main>
+            <h2>Quiz Game</h2>
+            <p>Challenge your knowledge. Climb the leaderboard. Play smart.</p>
+          </main>
+    
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="scores.html">Leaderboard</a></li>
+            <li><a href="Login.html">Login</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social" id="socialIcons">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 SportsQuiz. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="home.js"></script>
+
+</body>
+</html>

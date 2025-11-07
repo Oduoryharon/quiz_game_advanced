@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Scores</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="scores.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">
+      <i class="fas fa-trophy"></i> 
+      <span>Quiz Champions</span>
+    </div>
+    <div class="user-info" id="userInfo">
+      <span id="welcomeText">Welcome, Player!</span>
+      <button id="logoutBtn" class="logout-btn">
+        <i class="fas fa-sign-out-alt"></i> Logout
+      </button>
+    </div>
+  </div>
+
+  <!-- Stats Cards -->
+  <div class="stats-section">
+    <div class="stat-card">
+      <i class="fas fa-users"></i>
+      <div class="stat-info">
+        <h3 id="totalPlayers">0</h3>
+        <p>Total Players</p>
+      </div>
+    </div>
+    <div class="stat-card">
+      <i class="fas fa-gamepad"></i>
+      <div class="stat-info">
+        <h3 id="totalGames">0</h3>
+        <p>Games Played</p>
+      </div>
+    </div>
+    <div class="stat-card">
+      <i class="fas fa-star"></i>
+      <div class="stat-info">
+        <h3 id="yourBest">0</h3>
+        <p>Your Best Score</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Leaderboard Section -->
+  <div class="leaderboard-container">
+    <div class="leaderboard-header">
+      <h1><i class="fas fa-trophy"></i> Hall of Fame</h1>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Categories</button>
+        <button class="filter-btn" data-filter="Science">Science</button>
+        <button class="filter-btn" data-filter="History">History</button>
+        <button class="filter-btn" data-filter="Sports">Sports</button>
+      </div>
+    </div>
+    
+    <div class="leaderboard-table">
+      <div class="table-header">
+        <div class="rank-col">Rank</div>
+        <div class="player-col">Player</div>
+        <div class="score-col">Score</div>
+        <div class="category-col">Category</div>
+        <div class="date-col">Date</div>
+      </div>
+      <div class="table-body" id="scoresBody">
+        <!-- Scores will be loaded here -->
+      </div>
+    </div>
+    
+    <div class="action-buttons">
+      <button class="action-btn primary" id="playAgainBtn">
+        <i class="fas fa-play"></i> Play Again
+      </button>
+      <button class="action-btn secondary" onclick="window.location.href='home.html'">
+        <i class="fas fa-home"></i> Home
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-bottom">
+      &copy; 2025 SportsQuiz. All rights reserved.
+    </div>
+  </footer>
+  <script src="scores.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Game - Sign Up</title>
+  <link rel="stylesheet" href="sign-up.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-box">
+      <h1>Create Account</h1>
+      <form id="signupForm"> <!-- ✅ FIXED: lowercase ID to match JS -->
+        <div class="input-group">
+          <i class="fa fa-user"></i>
+          <input type="text" id="username" placeholder="Username" required>
+        </div>
+        <div class="input-group">
+          <i class="fa fa-envelope"></i>
+          <input type="email" id="email" placeholder="Email" required>
+        </div>
+        <div class="input-group">
+          <i class="fa fa-lock"></i>
+          <input type="password" id="password" placeholder="Password" required>
+        </div>
+        <div class="terms">
+          <label>
+            <input type="checkbox" id="terms" required>
+            I agree to the <a href="Terms.html">terms and conditions</a>
+          </label>
+        </div>
+        <button type="submit" id="signup-button" class="btn">Sign Up</button>
+        <p id="message"></p> <!-- ✅ FIXED: matches JS message ID -->
+        <p>Already have an account? <a href="Login.html">Login</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ✅ Link to your signup logic -->
+  <script src="signup.js"></script>
+</body>
+</html>
